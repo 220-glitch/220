@@ -1,0 +1,6 @@
+{
+  "name": "SiamTable",
+  "description": "A simple, mobile-first English guide to Thai food and street food for international travelers, with categories, signature dishes, recommended local spots, prices, and map directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
