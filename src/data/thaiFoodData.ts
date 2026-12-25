@@ -12,6 +12,12 @@ const IMG_MOO_PING = '/src/assets/images/thai_moo_ping_skewers_1798194972626.jpg
 const IMG_PAD_SEE_EW = '/src/assets/images/thai_pad_see_ew_1798194972933.jpg';
 const IMG_KHAO_SOI = '/src/assets/images/thai_khao_soi_1798194973288.jpg';
 const IMG_BOAT_NOODLES = '/src/assets/images/thai_boat_noodles_1798194973972.jpg';
+const IMG_CRAB_RICE = '/src/assets/images/thai_crab_fried_rice_1798195271678.jpg';
+const IMG_MASSAMAN = '/src/assets/images/thai_massaman_curry_1798195272950.jpg';
+const IMG_MOO_KROB = '/src/assets/images/thai_crispy_pork_belly_1798195273108.jpg';
+const IMG_KHAO_MAN_GAI = '/src/assets/images/thai_khao_man_gai_1798195272435.jpg';
+const IMG_TOM_KHA_GAI = '/src/assets/images/thai_tom_kha_gai_1798195272954.jpg';
+const IMG_KANOM_KROK = '/src/assets/images/thai_kanom_krok_1798195274154.jpg';
 
 export const FOOD_CATEGORIES: FoodCategory[] = [
   {
@@ -179,7 +185,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Seafood & egg',
     recommended: false,
-    image: IMG_PAD_KRA_PAO,
+    image: IMG_CRAB_RICE,
     bestTime: 'Anytime, great first meal',
     orderThai: 'ข้าวผัดปูหนึ่งจาน ไม่ใส่พริก',
     orderPhonetic: 'Kâo pàt poo nèung jaan, mâi sài prík',
@@ -225,7 +231,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Pork (chicken available)',
     recommended: false,
-    image: HERO_IMAGE,
     bestTime: 'Lunch or casual dinner',
     orderThai: 'ข้าวหมูกระเทียมไข่เจียว',
     orderPhonetic: 'Kâo moo krà-tiam kài jiao',
@@ -332,7 +337,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 1,
     dietary: 'Contains peanuts (chicken option)',
     recommended: true,
-    image: IMG_GREEN_CURRY,
+    image: IMG_MASSAMAN,
     bestTime: 'Dinner',
     orderThai: 'แกงมัสมั่นไก่ ไม่เผ็ด',
     orderPhonetic: 'Gaeng mát-sà-màn gài, mâi pèt',
@@ -472,7 +477,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 1,
     dietary: 'Vegan option (no oyster sauce)',
     recommended: false,
-    image: IMG_PAD_SEE_EW,
     bestTime: 'Dinner sharing plate',
     orderThai: 'ผัดผักบุ้งไฟแดง เจ ไม่ใส่พริก',
     orderPhonetic: 'Pàt pàk bûng fai daeng jeh, mâi sài prík',
@@ -518,7 +522,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 1,
     dietary: 'Contains tree nuts (cashews)',
     recommended: false,
-    image: IMG_PAD_SEE_EW,
     bestTime: 'Lunch or dinner',
     orderThai: 'ไก่ผัดเม็ดมะม่วงหนึ่งจาน เผ็ดน้อย',
     orderPhonetic: 'Gài pàt mét má-mûang nèung jaan, pèt nói',
@@ -612,7 +615,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Pork',
     recommended: true,
-    image: IMG_FRIED_CHICKEN,
+    image: IMG_MOO_KROB,
     bestTime: 'Lunch or late-night supper',
     orderThai: 'ข้าวหมูกรอบหนึ่งจาน ราดน้ำฉ่ำๆ',
     orderPhonetic: 'Kâo moo gròp nèung jaan, râat náam chàm-chàm',
@@ -658,7 +661,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 1,
     dietary: 'Shellfish & egg',
     recommended: false,
-    image: IMG_PAD_THAI,
     bestTime: 'Evening',
     orderThai: 'หอยทอดกรอบหนึ่งจาน',
     orderPhonetic: 'Hŏi tôt gròp nèung jaan',
@@ -752,7 +754,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Gluten-free without soy sauce',
     recommended: true,
-    image: IMG_STEAMED_FISH,
+    image: IMG_KHAO_MAN_GAI,
     bestTime: 'Breakfast or lunch',
     orderThai: 'ข้าวมันไก่เนื้อน่องไม่เอาหนัง',
     orderPhonetic: 'Kâo man gài néua nâng mâi ao năng',
@@ -798,7 +800,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Pork, shellfish & wheat wrapper',
     recommended: false,
-    image: IMG_STEAMED_FISH,
     bestTime: 'Morning snack',
     orderThai: 'ขนมจีบหนึ่งกล่อง ราดกระเทียมเจียว',
     orderPhonetic: 'Kà-nŏm jèep nèung glòng, râat krà-tiam jiao',
@@ -905,7 +906,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 1,
     dietary: 'Chicken (tofu vegetarian option)',
     recommended: true,
-    image: IMG_GREEN_CURRY,
+    image: IMG_TOM_KHA_GAI,
     bestTime: 'Any meal',
     orderThai: 'ต้มข่าไก่ ไม่ใส่พริก',
     orderPhonetic: 'Tôm kàa gài, mâi sài prík',
@@ -951,7 +952,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Pork & egg tofu (vegan option)',
     recommended: false,
-    image: IMG_TOM_YUM,
     bestTime: 'Lunch or light dinner',
     orderThai: 'แกงจืดเต้าหู้หมูสับหนึ่งถ้วย',
     orderPhonetic: 'Gaeng jùet tâo-hûu moo sàp nèung tûai',
@@ -1104,7 +1104,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Pork, egg, wheat noodles',
     recommended: false,
-    image: IMG_BOAT_NOODLES,
     bestTime: 'Late dinner or midnight walk',
     orderThai: 'บะหมี่เกี๊ยวหมูแดงแห้งหนึ่งชาม',
     orderPhonetic: 'Bà-mèe gíao moo daeng hâeng nèung chaam',
@@ -1198,7 +1197,7 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Vegan & gluten-free',
     recommended: true,
-    image: IMG_MANGO_RICE,
+    image: IMG_KANOM_KROK,
     bestTime: 'Morning or late afternoon',
     orderThai: 'ขนมครกหนึ่งกล่อง รวมหน้า',
     orderPhonetic: 'Kà-nŏm krók nèung glòng, ruam nâa',
@@ -1244,7 +1243,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Contains peanuts (pork)',
     recommended: false,
-    image: IMG_MOO_PING,
     bestTime: 'Late afternoon or dinner starter',
     orderThai: 'หมูสะเต๊ะหนึ่งชุดสิบไม้',
     orderPhonetic: 'Moo sà-té nèung chút sìp mái',
@@ -1351,7 +1349,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Vegan & gluten-free (no egg option)',
     recommended: false,
-    image: IMG_MANGO_RICE,
     bestTime: 'Evening dessert',
     orderThai: 'บัวลอยธรรมดาไม่ใส่ไข่',
     orderPhonetic: 'Bua loi tam-má-daa mâi sài kài',
@@ -1397,7 +1394,6 @@ export const DISHES: Dish[] = [
     spiceLevel: 0,
     dietary: 'Vegetarian (dairy & wheat)',
     recommended: true,
-    image: IMG_MANGO_RICE,
     bestTime: 'Night market treat',
     orderThai: 'โรตีกล้วยใส่ไข่ หวานน้อย',
     orderPhonetic: 'Roh-tee glûai sài kài, wăan nói',
